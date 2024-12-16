@@ -45,7 +45,7 @@ Users can run a single Python script, which will run both the R script and the P
 - Closed Granted/Accepted: There is at least one submission that was granted or accepted for the Case Number. 
 - Closed Denied/Closed Other: There is at least one submission that was denied for the Case Number
 - Rejected Only: All submissions were rejected. None of them where given the status of Closed Granted, Accepted, Closed Denied, or Closed Other. This means the complaint was never formally inspected due to paperwork errors. 
-- [State]_PrimarySubjectByStatus.pdf: A visualization of the [State]_PrimarySubjectAnalysis.csv report.
+- [State]_PrimarySubjectByStatus.pdf: A visualization of the [State]_PrimarySubjectAnalysis.csv report. 
 - [State]_PrimarySubjectsYearlyBreakdown.pdf: A visualization which shows the top 10 Primary Subjects for unique complaints between Jan 2000 - May 2024. For each of the top 10 complaints we can see how the number of complaints with that Primary Subject per year fluxuates through the years. 
 - [State]_SecondarySubjectAnalysis.csv: A report which shows the status breakdown of the most common Secondary Subjects for unique complaints. 
         - Closed Granted/Accepted: There is at least one submission that was granted or accepted for the Case Number. 
